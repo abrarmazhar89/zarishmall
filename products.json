@@ -477,13 +477,20 @@
       "compare": 2000,
       "category": "Health & Wellness",
       "handle": "6pcs-stainless-steel-ear-wax-removal-kit-for-ear-care-cleaning",
-      "images": 8,
+      "images": 5,
       "desc": "A 12-piece stainless steel ear care and cleaning kit with 2 sets of 6 different-shaped tools for safe and effective earwax removal.",
       "features": [
         "12 tools total (2 × 6 set)",
         "Medical-grade stainless steel",
         "Multiple tip shapes",
         "Includes travel storage case"
+      ],
+      "imageUrls": [
+        "https://hhcnewapp.blr1.cdn.digitaloceanspaces.com/uploads/2024/09/WhatsApp-Image-2024-09-12-at-12.45.34-AM.jpeg",
+        "https://hhcnewapp.blr1.cdn.digitaloceanspaces.com/uploads/2023/10/3f842fb60af0499443cb925ac9c94370.jpg_750x750.jpg_.webp",
+        "https://hhcnewapp.blr1.cdn.digitaloceanspaces.com/uploads/2023/10/fc4eb4b73320dc7578555b3dd2792d35.jpg_750x750.jpg_.webp",
+        "https://hhcnewapp.blr1.cdn.digitaloceanspaces.com/uploads/2023/10/f4a4915c2da5770433e47e91011c980d.jpg_750x750.jpg_-1.webp",
+        "https://hhcnewapp.blr1.cdn.digitaloceanspaces.com/uploads/2024/09/WhatsApp-Image-2024-09-30-at-5.23.46-PM.jpeg"
       ]
     },
     {
