@@ -494,22 +494,6 @@
       ]
     },
     {
-      "id": 33,
-      "name": "Bundle Winter Silicone Socks & Gloves",
-      "price": 999,
-      "compare": 1799,
-      "category": "Personal Care",
-      "handle": "winter-silicone-socks-and-gloves",
-      "images": 10,
-      "desc": "A deep moisturizing bundle of silicone socks and gloves that locks in cream for soft, crack-free hands and feet overnight.",
-      "features": [
-        "Deep moisturizing gel lining",
-        "Reusable silicone material",
-        "Repairs cracked heels & hands",
-        "Suitable for all sizes"
-      ]
-    },
-    {
       "id": 34,
       "name": "Melodine Japanese Pain Relief Gel",
       "price": 999,
