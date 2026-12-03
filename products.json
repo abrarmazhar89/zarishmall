@@ -83,6 +83,13 @@
       "icon": "ri-price-tag-3-line",
       "color": "#ad1457",
       "bg": "#f0f4f8"
+    },
+    {
+      "id": "electric-water-heater",
+      "name": "Electric Water Heater",
+      "icon": "ri-sparkling-2-line",
+      "color": "#ad1457",
+      "bg": "#f0f4f8"
     }
   ],
   "products": [
@@ -1459,8 +1466,8 @@
     },
     {
       "id": 65,
-      "name": "NSG F8 NON Current 2000W Stainless Steel Electric Heating Coil with Box – Portable Water Heater",
-      "category": "Electrical Tools",
+      "name": "NSG F8 Shock Proof 2000W Stainless Steel Electric Heating Coil with Box – Portable Water Heater",
+      "category": "Electric Water Heater",
       "handle": "nsg-f8-non-current-2000w-stainless-steel-electric-heating-coil-with-box-portable-water-heater",
       "price": 750,
       "compare": 1200,
